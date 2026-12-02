@@ -191,7 +191,7 @@ export const projects = [
     id: 1,
     title: "Multi-agent AI Application",
     description:
-      "Designed and developed a scalable AI-powered multi-agent platform that intelligently routes user requests to specialized AI agents based on task type. Built using a microservices architecture with production-ready cloud deployment and automated CI/CD.",
+      "Designed and developed a full-stack AI-powered multi-agent platform using LangGraph and LangChain.js, with a microservices architecture to route user requests to specialized AI agents. Implemented PDF-based RAG with persistent Qdrant collections and metadata filtering, and integrated Redis for caching and MongoDB for data storage. Containerized backend services using Docker and deployed the application on Render and Vercel.",
     image: Multi_agent,
     tags: [
       "React JS",
@@ -207,7 +207,7 @@ export const projects = [
       "Motion",
     ],
     github: "https://github.com/Ganeshmurdeshwarr/Multi-Agent-AI-App",
-    webapp: "https://redirect-multi-agent-git-main-ganesh-devadigas-projects.vercel.app/",
+    webapp: "https://multi-agent-ai-app.vercel.app",
   },
   {
     id: 2,
@@ -332,4 +332,3 @@ export const projects = [
     webapp: "http://jscode-editor.vercel.app",
   },
 ];
-gits
