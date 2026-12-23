@@ -54,6 +54,7 @@ import E_commerce from "./assets/work_logo/E-commerce.png";
 import chat from "./assets/work_logo/Chat-app.png";
 import ReactUI from "./assets/work_logo/ReactUI.png";
 import Multi_agent from "./assets/work_logo/Multi-agent.png";
+import Nexora from "./assets/work_logo/Nexora.png";
 
 export const SkillsInfo = [
   {
@@ -171,7 +172,7 @@ export const projects = [
     title: "Nexora AI – AI-Powered Multi-Agent Personal Assistant",
     description:
       "Developed Nexora AI, a full-stack AI assistant using the MERN stack, LangGraph, and MCP to enable intelligent conversations and multi-agent workflows. Integrated specialized AI agents for web search, image analysis, email management, calendar scheduling, and Instagram publishing. Implemented OAuth 2.0 authentication to connect Gmail, Google Calendar, and Instagram, and built a responsive React interface using Redux Toolkit and Tailwind CSS, deployed on Render.",
-    image: Multi_agent,
+    image: Nexora,
     tags: [
       "React JS",
       "LangChain",
@@ -185,7 +186,7 @@ export const projects = [
       "Motion",
     ],
     github: "https://github.com/Ganeshmurdeshwarr/Nexora-AI",
-    webapp: "https://nexora-ai-4-mwau.onrender.com/agents",
+    webapp: "https://nexora-ai-4-mwau.onrender.com",
   },
   {
     id: 1,
